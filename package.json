@@ -1,0 +1,26 @@
+{
+  "name": "@linknode-app/linkable-video-to-blob",
+  "version": "1.0.0",
+  "description": "Linkable for video to blob",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "linknode",
+    "workflow"
+  ],
+  "author": "Linknode Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Linknode-App/linkable-video-to-blob.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
